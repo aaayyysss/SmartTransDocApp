@@ -1,0 +1,1 @@
+# SmartTransDoc Core Package
